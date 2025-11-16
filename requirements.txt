@@ -1,0 +1,18 @@
+# pip install -r requirements.txt
+# pip freeze
+# pip uninstall -r requirements.txt
+# pip freeze >> requirements.txt
+
+
+numpy==2.2.6
+pandas==2.2.2
+matplotlib==3.9.0
+seaborn==0.13.2
+scipy==1.15.3
+statsmodels==0.14.5
+scikit-learn==1.7.2
+openpyxl==3.1.5
+xlrd==2.0.2
+
+
+
